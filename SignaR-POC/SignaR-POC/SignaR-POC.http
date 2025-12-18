@@ -1,0 +1,6 @@
+@SignaR_POC_HostAddress = http://localhost:5288
+
+GET {{SignaR_POC_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
